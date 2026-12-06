@@ -895,5 +895,18 @@
     "source": "primary",
     "source_url": "https://d1.weather.com.cn/shweather/alarm.json",
     "raw_id": "浦东新区发布雷电黄色预警|2026-12-06T19:18"
+  },
+  {
+    "headline": "浦东新区更新大雾橙色预警",
+    "warning_type": "大雾",
+    "level": "橙色",
+    "area": "浦东新区",
+    "published_at": "2026-12-07T01:46",
+    "date_from": "2026-12-07",
+    "date_to": "2026-12-08",
+    "description": "浦东新区气象台2026年12月07日01时46分更新大雾黄色预警信号为大雾橙色预警信号：预计今天上午以前本区大部分街镇将出现能见度小于200米的浓雾，局部地区小于50米，大雾黄色预警信号更新为大雾橙色预警信号，对道路交通安全有较大影响，请注意防范。",
+    "source": "primary",
+    "source_url": "https://d1.weather.com.cn/shweather/alarm.json",
+    "raw_id": "浦东新区更新大雾橙色预警|2026-12-07T01:46"
   }
 ]
