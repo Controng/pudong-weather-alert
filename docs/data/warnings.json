@@ -960,5 +960,18 @@
     "source": "primary",
     "source_url": "https://d1.weather.com.cn/shweather/alarm.json",
     "raw_id": "浦东新区发布霜冻黄色预警|2026-12-20T21:51"
+  },
+  {
+    "headline": "浦东新区发布低温蓝色预警",
+    "warning_type": "低温",
+    "level": "蓝色",
+    "area": "浦东新区",
+    "published_at": "2026-12-21T16:35",
+    "date_from": "2026-12-21",
+    "date_to": "2026-12-22",
+    "description": "浦东新区气象台2026年12月21日16时35分发布低温蓝色预警信号：预计今天夜里到明天早晨本区大部分街镇最低气温将降至0℃以下，请敏感人群做好防寒保暖措施。",
+    "source": "primary",
+    "source_url": "https://d1.weather.com.cn/shweather/alarm.json",
+    "raw_id": "浦东新区发布低温蓝色预警|2026-12-21T16:35"
   }
 ]
