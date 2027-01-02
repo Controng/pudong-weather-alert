@@ -1,7 +1,7 @@
 {
-  "last_scraped": "2027-01-02T10:47:39+08:00",
-  "last_scraped_utc": "2027-01-02T02:47:39Z",
+  "last_scraped": "2027-01-02T19:39:11+08:00",
+  "last_scraped_utc": "2027-01-02T11:39:11Z",
   "last_published_in_data": "2026-12-21T20:58",
-  "scrape_run_id": "scrape-20270102-024739",
+  "scrape_run_id": "scrape-20270102-113911",
   "note": "last_scraped is updated by daily-scrape.yml on every GitHub Actions run. last_published_in_data is the most recent published_at in warnings.json."
 }
